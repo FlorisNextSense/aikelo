@@ -12,6 +12,7 @@
     var a = A(), grid = a.$('#grid'), cat = qs('cat') || 'all';
     if (cat !== 'all' && !CATS[cat]) cat = 'all';
     var catBar = a.$('#catFilters');
+    if (Object.keys(CATS).length < 2) catBar.style.display = 'none';
     catBar.innerHTML = [['all', 'Alles']].concat(Object.keys(CATS).map(function (k) { return [k, CATS[k].name]; }))
       .map(function (c) { return '<button class="chip" type="button" data-cat="' + c[0] + '">' + a.esc(c[1]) + '</button>'; }).join('');
     function render() {
@@ -35,14 +36,11 @@
   var LB_BG = { navy: ['#D3CEC3', '#E4E0D7'], bordeaux: ['#E7E2D8', '#D6D0C4'], groen: ['#D9D5CA', '#ECE8DF'], grijs: ['#2A2A2D', '#3A3A3E'], wit: ['#BDB6A8', '#CFC9BC'] };
   // Een korte tekst per ontwerp
   var LB_TEXT = {
-    'hoodie-verticaal': 'aikelo van boven naar beneden. Van een afstand al te lezen, van dichtbij gewoon een fijne hoodie.',
-    'hoodie-holle-letters': 'Made to live in, in een boog over je schouders. Het motto van het merk, groot op je rug.',
-    'hoodie-nummer': '01. Het eerste nummer van aikelo. Rustig grijs, met een groot cijfer op de rug.',
-    'hoodie-poster': 'Drie regels, als een poster op je rug. Lees maar: made to live in.',
     'longsleeve-stuiterend': 'De letters van aikelo vallen los over je rug, alsof ze net zijn neergegooid. Onderaan: een molen.',
-    'longsleeve-echo': 'aikelo, aikelo, aikelo, steeds zachter, als een echo. Onderaan: een fiets.',
-    'longsleeve-stempel': 'Een stempel op je rug, zoals op een oude brief. Onderaan: een tulp.',
-    'longsleeve-streep': 'Strepen, met een vette aikelo er dwars overheen. Klassiek, maar net anders.'
+    'longsleeve-motto': 'made to live in. Groot op je rug, zoals je het zou zeggen.',
+    'longsleeve-groot': 'Dikke bordeaux letters op wit. Het motto, niet te missen.',
+    'longsleeve-logo': 'Zwart, met aikelo over de borst. Achterop alleen een fluistering: made to live in.',
+    'longsleeve-streep': 'Strepen met een effen boord, en een vette aikelo er dwars overheen. Klassiek, maar net anders.'
   };
   P.lookbook = function () {
     var a = A(), n = 0;
@@ -78,15 +76,6 @@
       '<figure class="lb-step reveal"><div class="lb-step-img idea"><p>molen<br>fiets<br>tulp<br><em>made to live in</em></p></div><figcaption><span>Stap 2</span><b>Het idee</b>Wat Floris onderweg, thuis en op straat ziet, wordt een schets.</figcaption></figure>' +
       '<figure class="lb-step reveal' + (a.product('longsleeve-stuiterend-wit').soon ? ' soon' : '') + '"><div class="lb-step-img" style="background:#BDB6A8"><img src="' + a.img(a.product('longsleeve-stuiterend-wit'), 'wit', 'achter') + '" alt="De Longsleeve Stuiterend in wit, achterkant" loading="lazy"></div><figcaption><span>Stap 3</span><b>Een aikelo</b>Losse letters over de rug en een molen bij de zoom. Klaar om in te leven.</figcaption></figure>' +
       '</div></section>' +
-
-      // tussenstuk: de details bij de zoom
-      '<section class="lb-quote reveal"><p class="lb-quote-big">Een molen langs de weg.<br>Een fiets.<br>Een tulp.</p>' +
-      '<p class="lead">Kijk onderaan de rug van elke longsleeve. Daar staat een klein symbool, iets wat je elke dag ziet en pas opvalt als je beter kijkt.</p></section>' +
-      '<div class="lb-details">' +
-      detail('longsleeve-stuiterend-wit', 'wit', 'De molen', 'Bij de Longsleeve Stuiterend.') +
-      detail('longsleeve-echo-bordeaux', 'bordeaux', 'De fiets', 'Bij de Longsleeve Echo.') +
-      detail('longsleeve-stempel-navy', 'navy', 'De tulp', 'Bij de Longsleeve Stempel.') +
-      '</div>' +
 
       chapter('01', 'Longsleeves', 'Een print op de rug, een symbool bij de zoom. Van voren een klein aikelo op de borst of bij de zoom.') +
       (longs.length ? longs.map(look).join('') : '<div class="lb-soon reveal"><p class="eyebrow">Collectie No. 1</p><p class="lb-quote-big">Coming soon</p><p class="lead">De looks komen hier zodra de eerste stukken klaar zijn.</p></div>') +
@@ -222,8 +211,7 @@
         rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + ' cm</td><td>' + r[2] + ' cm</td><td>' + r[3] + ' cm</td></tr>'; }).join('') + '</tbody></table></div>';
     }
     return '<p class="note">Gemeten plat op tafel. Borst is de breedte van oksel tot oksel.</p>' +
-      t('Longsleeves', [['S', 51, 69, 61], ['M', 54, 72, 62], ['L', 57, 74, 63], ['XL', 60, 76, 64]]) +
-      t('Hoodies', [['S', 59, 67, 57], ['M', 62, 70, 58], ['L', 65, 72, 59], ['XL', 68, 74, 60]]);
+      t('Longsleeves', [['S', 51, 69, 61], ['M', 54, 72, 62], ['L', 57, 74, 63], ['XL', 60, 76, 64]]);
   }
   window.AIKELO_SIZE_TABLES = sizeTables;
   P.info = function () { A().$('#sizeTables').innerHTML = sizeTables(); };

@@ -142,7 +142,7 @@
       '<a href="mailto:' + esc(CFG.email) + '" aria-label="Mail aikelo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></a>' +
       '</div></div>' +
       '<div class="footer-cols">' +
-      col('Kleding', [['shop', 'Alles'], ['shop?cat=hoodies', 'Hoodies'], ['shop?cat=longsleeves', 'Longsleeves'], ['lookbook', 'Lookbook']]) +
+      col('Kleding', [['shop', 'Alles'], ['shop?cat=longsleeves', 'Longsleeves'], ['lookbook', 'Lookbook']]) +
       col('Aikelo', [['over', 'Ons verhaal'], ['wishlist', 'Wishlist'], [insta, 'Instagram', true], [tiktok, 'TikTok', true]]) +
       col('Saaie dingen', [['info#retour', 'Retourneren &amp; ruilen'], ['voorwaarden', 'Voorwaarden'], ['privacy', 'Privacy']]) +
       col('Hulp', [['info#verzending', 'Verzending'], ['info#maten', 'Maattabel'], ['info#faq', 'Veelgestelde vragen'], ['contact', 'Contact']]) +
@@ -161,7 +161,7 @@
       '<div class="search-panel" id="search" role="dialog" aria-modal="true" aria-label="Zoeken" aria-hidden="true">' +
       '<div class="search-inner"><div class="search-bar">' + ICONS.search +
       '<label class="sr-only" for="searchInput">Zoek in de kleding</label>' +
-      '<input id="searchInput" type="search" placeholder="Zoek op hoodie, longsleeve, kleur…" autocomplete="off">' +
+      '<input id="searchInput" type="search" placeholder="Zoek op longsleeve, streep, kleur…" autocomplete="off">' +
       '<button class="icon-btn" type="button" id="searchClose" aria-label="Zoeken sluiten">' + ICONS.close + '</button></div>' +
       '<div class="search-results" id="searchResults" aria-live="polite"></div></div></div>' +
       '<div class="toast" id="toast" role="status" aria-live="polite"></div>';
@@ -236,7 +236,7 @@
         var c = p.colors[0];
         return '<a class="search-item" href="' + url(p, c) + '"><span class="search-thumb"><img src="' + img(p, c, 'achter') + '" alt="" loading="lazy"></span>' +
           '<span><b>' + esc(p.name) + '</b><small>' + esc(CATS[p.cat].name) + ' · ' + esc(COLORS[c].name) + ' · ' + (p.soon ? 'Coming soon' : money(p.price)) + '</small></span></a>';
-      }).join('') + '</div>' : '<p class="note">Niets gevonden. Probeer “hoodie”, “streep” of een kleur zoals “groen”.</p>');
+      }).join('') + '</div>' : '<p class="note">Niets gevonden. Probeer “streep” of een kleur zoals “groen”.</p>');
   }
   function openSearch() {
     lastFocus = document.activeElement;
