@@ -200,7 +200,8 @@
         '<div class="totals"><div><span>Subtotaal</span><span>' + money2(st) + '</span></div>' +
         '<div><span>Verzending</span><span>' + (Cart.shipping() ? money2(Cart.shipping()) : 'Gratis') + '</span></div>' +
         '<div class="grand"><span>Totaal</span><span>' + money2(st + Cart.shipping()) + '</span></div></div>' +
-        '<a class="btn block" href="afrekenen">Afrekenen</a>';
+        '<a class="btn block" href="afrekenen">Afrekenen</a>' +
+        '<p class="note" style="margin-top:10px;text-align:center">14 dagen bedenktijd · <a href="info#retour">ruilen of retourneren</a></p>';
     }
     document.dispatchEvent(new CustomEvent('cart:change'));
   }

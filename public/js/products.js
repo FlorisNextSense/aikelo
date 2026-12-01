@@ -25,12 +25,19 @@ window.AIKELO_COLORS = {
   zwart:            { name: 'Zwart',            hex: '#161616' }
 };
 
+// Maattabel van de effen longsleeves, plat gemeten in cm (kan tot 2,5 cm afwijken)
+window.AIKELO_SIZE_CHART = [
+  // maat, breedte (oksel tot oksel), lengte
+  ['S', 52, 70.5], ['M', 56, 73.5], ['L', 60, 76.5], ['XL', 64, 79.5], ['2XL', 68, 82.5], ['3XL', 72, 85.5]
+];
+
 window.AIKELO_CATEGORIES = {
   longsleeves: { name: 'Longsleeves', blurb: 'Longsleeves met print voor en achter.' }
 };
 
 (function () {
-  var LS_SIZES = ['S', 'M', 'L', 'XL'];
+  var LS_SIZES = ['S', 'M', 'L', 'XL', '2XL', '3XL']; // maattabel: AIKELO_SIZE_CHART hieronder
+  var STREEP_SIZES = ['S', 'M', 'L', 'XL'];
 
   window.AIKELO_PRODUCTS = [
     {
@@ -68,7 +75,7 @@ window.AIKELO_CATEGORIES = {
     {
       id: 'longsleeve-streep', code: 'S', cat: 'longsleeves',
       name: 'Longsleeve Streep', price: 39.95, img: 'streep',
-      colors: ['navy', 'groen', 'zwart'], sizes: LS_SIZES,
+      colors: ['navy', 'groen', 'zwart'], sizes: STREEP_SIZES, soon: true,
       short: 'Wit met gekleurde strepen, print direct over de strepen.',
       desc: 'Een klassieke streep in wit met navy, groen of zwart, met een effen boord in dezelfde kleur. De aikelo-print staat direct over de strepen heen: rood op navy en zwart, geel op groen.',
       isNew: false
@@ -84,7 +91,7 @@ window.AIKELO_CATEGORIES = {
       v.id = p.id + '-' + c;
       v.base = p.id;
       v.colors = [c];
-      v.soon = true; // alles nog coming soon (op false zetten zodra iets te koop is)
+      v.soon = !!p.soon; // soon: true bij een product = nog Coming soon, niet te bestellen
       flat.push(v);
     });
   });

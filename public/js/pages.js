@@ -139,7 +139,7 @@
       '</form>' +
       '<ul class="perks">' +
       '<li>' + I.truck + 'Verzonden binnen ' + a.esc(CFG.deliveryText) + ', gratis vanaf ' + a.money(CFG.freeShippingFrom) + '</li>' +
-      '<li>' + I.ret + '14 dagen bedenktijd, ruilen kan</li>' +
+      '<li>' + I.ret + '14 dagen bedenktijd: <a href="info#retour">ruilen of retourneren</a></li>' +
       '<li>' + I.pen + 'Ontworpen uit eigen schetsen</li>' +
       '</ul>' +
       '<div class="accs">' +
@@ -206,12 +206,12 @@
       '<h2 id="sgTitle" style="font-size:22px;margin-bottom:16px">Maattabel</h2>' + sizeTables() + '</div></div>';
   }
   function sizeTables() {
-    function t(title, rows) {
-      return '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:18px 0 8px">' + title + '</h3><div class="table-scroll"><table class="sizes-t"><thead><tr><th>Maat</th><th>Borst (½)</th><th>Lengte</th><th>Mouw</th></tr></thead><tbody>' +
-        rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + ' cm</td><td>' + r[2] + ' cm</td><td>' + r[3] + ' cm</td></tr>'; }).join('') + '</tbody></table></div>';
-    }
-    return '<p class="note">Gemeten plat op tafel. Borst is de breedte van oksel tot oksel.</p>' +
-      t('Longsleeves', [['S', 51, 69, 61], ['M', 54, 72, 62], ['L', 57, 74, 63], ['XL', 60, 76, 64]]);
+    var n = function (x) { return String(x).replace('.', ','); };
+    return '<p class="note">Gemeten plat op tafel. Breedte is van oksel tot oksel. Maten kunnen tot 2,5 cm afwijken.</p>' +
+      '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:18px 0 8px">Longsleeves</h3><div class="table-scroll"><table class="sizes-t"><thead><tr><th>Maat</th><th>Breedte</th><th>Lengte</th></tr></thead><tbody>' +
+      window.AIKELO_SIZE_CHART.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + n(r[1]) + ' cm</td><td>' + n(r[2]) + ' cm</td></tr>'; }).join('') +
+      '</tbody></table></div>' +
+      '<p class="note" style="margin-top:10px">Geldt voor de effen longsleeves (Made to live in, Stuiterend, Groot en Logo). Twijfel je? Leg een longsleeve die goed zit plat neer en vergelijk.</p>';
   }
   window.AIKELO_SIZE_TABLES = sizeTables;
   P.info = function () { A().$('#sizeTables').innerHTML = sizeTables(); };
@@ -232,7 +232,7 @@
         '<div class="totals" style="margin-top:12px"><div><span>Subtotaal</span><span>' + a.money2(st) + '</span></div>' +
         '<div><span>Verzending</span><span>' + (sh ? a.money2(sh) : 'Gratis') + '</span></div>' +
         '<div class="grand"><span>Totaal</span><span>' + a.money2(st + sh) + '</span></div></div>' +
-        '<p class="note" style="margin-top:14px">Alle prijzen zijn inclusief btw.</p>';
+        '<p class="note" style="margin-top:14px">Alle prijzen zijn inclusief btw. Past het niet? Je hebt 14 dagen om te ruilen of te retourneren (<a href="info#retour">hoe het werkt</a>).</p>';
     }
     summary();
     document.addEventListener('cart:change', summary);

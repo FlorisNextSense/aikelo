@@ -1,6 +1,6 @@
 # AIKELO — webshop
 
-*made to live in.* De website van aikelo: longsleeves en hoodies uit eigen schetsen.
+*made to live in.* De website van aikelo: longsleeves uit eigen schetsen.
 
 Statische site (HTML, CSS en JavaScript), geen build-stap nodig. Alles wat online komt staat in [public/](public/).
 
@@ -17,7 +17,7 @@ Open daarna http://localhost:8080.
 | Pagina | Bestand |
 |---|---|
 | Home | `public/index.html` |
-| Coming soon-scherm (online op élke pagina zolang `COMING_SOON: "true"` in `.github/workflows/pages.yml` staat; lokaal zie je gewoon de winkel) | `public/coming-soon.html` |
+| Coming soon-scherm (online op élke pagina als `COMING_SOON: "true"` in `.github/workflows/pages.yml` staat; lokaal zie je gewoon de winkel) | `public/coming-soon.html` |
 | Shop met filters (soort, kleur, sorteren) | `public/shop.html` |
 | Productpagina (kleur, maat, aantal, voor- en achterkant, zoom, maattabel) | `public/product.html?id=…` |
 | Winkelmandje (schuift in vanaf rechts op elke pagina, bewaard in de browser) | `public/js/app.js` |
