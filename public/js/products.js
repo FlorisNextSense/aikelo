@@ -75,10 +75,10 @@ window.AIKELO_CATEGORIES = {
     {
       id: 'longsleeve-streep', code: 'S', cat: 'longsleeves',
       name: 'Longsleeve Streep', price: 39.95, img: 'streep',
-      colors: ['navy', 'groen', 'zwart'], sizes: STREEP_SIZES, soon: true,
+      colors: ['navy', 'groen', 'zwart'], sizes: STREEP_SIZES,
       short: 'Wit met gekleurde strepen, print direct over de strepen.',
       desc: 'Een klassieke streep in wit met navy, groen of zwart, met een effen boord in dezelfde kleur. De aikelo-print staat direct over de strepen heen: rood op navy en zwart, geel op groen.',
-      isNew: false
+      isNew: true
     }
   ];
 
