@@ -27,7 +27,7 @@ jobs:
       # Winkel openen? Zet hieronder "false" en push.
       - name: Coming soon op elke pagina
         env:
-          COMING_SOON: "false"
+          COMING_SOON: "true"
         run: |
           if [ "$COMING_SOON" = "true" ]; then
             for f in public/*.html; do
