@@ -42,7 +42,7 @@ window.AIKELO_CATEGORIES = {
   window.AIKELO_PRODUCTS = [
     {
       id: 'longsleeve-motto', code: 'A', cat: 'longsleeves',
-      name: 'Longsleeve Made to live in', price: 39.95, img: 'ls-motto',
+      name: 'Longsleeve Made to live in', price: 69.99, img: 'ls-motto',
       colors: ['navy'], sizes: LS_SIZES,
       short: '“made to live in.” groot op de rug, klein aikelo bij de zoom.',
       desc: 'Op de rug “made to live in.” in grote witte letters. Van voren alleen een klein aikelo bij de zoom.',
@@ -50,7 +50,7 @@ window.AIKELO_CATEGORIES = {
     },
     {
       id: 'longsleeve-stuiterend', code: 'A', cat: 'longsleeves',
-      name: 'Longsleeve Stuiterend', price: 39.95, img: 'ls-stuiterend',
+      name: 'Longsleeve Stuiterend', price: 69.99, img: 'ls-stuiterend',
       colors: ['wit'], sizes: LS_SIZES,
       short: 'Losse letters die over de rug stuiteren, een molentje bij de zoom.',
       desc: 'De letters van aikelo vallen los over je rug, alsof ze net zijn neergegooid. Onderaan de rug een klein molentje tussen “made to” en “live in”. Voor een klein aikelo-woordje op de borst en “made to live in · 2026” bij de zoom.',
@@ -58,7 +58,7 @@ window.AIKELO_CATEGORIES = {
     },
     {
       id: 'longsleeve-groot', code: 'C', cat: 'longsleeves',
-      name: 'Longsleeve Groot', price: 39.95, img: 'ls-groot',
+      name: 'Longsleeve Groot', price: 69.99, img: 'ls-groot',
       colors: ['wit'], sizes: LS_SIZES,
       short: 'Vette bordeaux letters “made to live in.” op de rug.',
       desc: 'Wit, met op de rug “made to live in.” in dikke bordeaux letters. Van voren een klein bordeaux aikelo op de borst.',
@@ -66,7 +66,7 @@ window.AIKELO_CATEGORIES = {
     },
     {
       id: 'longsleeve-logo', code: 'E', cat: 'longsleeves',
-      name: 'Longsleeve Logo', price: 39.95, img: 'ls-logo',
+      name: 'Longsleeve Logo', price: 69.99, img: 'ls-logo',
       colors: ['zwart'], sizes: LS_SIZES,
       short: 'Zwart, aikelo over de borst, klein motto op de rug.',
       desc: 'Zwart met aikelo groot over de borst. Op de rug, laag bij de zoom, een klein “made to live in”.',
@@ -74,7 +74,7 @@ window.AIKELO_CATEGORIES = {
     },
     {
       id: 'longsleeve-streep', code: 'S', cat: 'longsleeves',
-      name: 'Longsleeve Streep', price: 39.95, img: 'streep',
+      name: 'Longsleeve Streep', price: 74.99, img: 'streep',
       colors: ['navy', 'groen', 'zwart'], sizes: STREEP_SIZES,
       short: 'Wit met gekleurde strepen, print direct over de strepen.',
       desc: 'Een klassieke streep in wit met navy, groen of zwart, met een effen boord in dezelfde kleur. De aikelo-print staat direct over de strepen heen: rood op navy en zwart, geel op groen.',
