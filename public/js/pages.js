@@ -80,7 +80,7 @@
       '<div class="lb-steps">' +
       '<figure class="lb-step reveal"><div class="lb-step-img grey"><img src="img/lookbook/template-longsleeve.jpg" alt="Leeg template van een longsleeve, voor- en achterkant" loading="lazy"></div><figcaption><span>Stap 1</span><b>Het lege template</b>Een longsleeve zonder iets erop. Nog alles kan.</figcaption></figure>' +
       '<figure class="lb-step reveal"><div class="lb-step-img idea"><p>aikelo<br>01<br>live in<br><em>made to live in</em></p></div><figcaption><span>Stap 2</span><b>Het idee</b>Wat Floris onderweg, thuis en op straat ziet, wordt een schets.</figcaption></figure>' +
-      '<figure class="lb-step reveal"><div class="lb-step-img" style="background:#D9D5CA"><img src="' + a.img(a.product('longsleeve-01-groen'), 'groen', 'achter') + '" alt="De Longsleeve 01 in groen, achterkant" loading="lazy"></div><figcaption><span>Stap 3</span><b>Een aikelo</b>Een groot 01 op de rug, aikelo eronder. Klaar om in te leven.</figcaption></figure>' +
+      '<figure class="lb-step reveal"><div class="lb-step-img" style="background:#D9D5CA"><img src="' + a.img(a.product('longsleeve-01-groen'), 'groen', 'achter') + '" alt="Groene longsleeve met 01, achterkant" loading="lazy"></div><figcaption><span>Stap 3</span><b>Een aikelo</b>Een groot 01 op de rug, aikelo eronder. Klaar om in te leven.</figcaption></figure>' +
       '</div></section>' +
 
       chapter('01', 'Longsleeves', 'Op de rug mag het groot. Van voren een klein aikelo op de borst of bij de zoom.') +
@@ -218,8 +218,8 @@
       '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:18px 0 8px">Longsleeves</h3><div class="table-scroll"><table class="sizes-t"><thead><tr><th>Maat</th><th>Breedte</th><th>Lengte</th></tr></thead><tbody>' +
       window.AIKELO_SIZE_CHART.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + n(r[1]) + ' cm</td><td>' + n(r[2]) + ' cm</td></tr>'; }).join('') +
       '</tbody></table></div>' +
-      '<p class="note" style="margin-top:10px">Geldt voor de effen longsleeves (Logo, Made to live in, 01 en Live in). Twijfel je? Leg een longsleeve die goed zit plat neer en vergelijk.</p>' +
-      '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:22px 0 8px">Hoodies en Streep</h3><p class="note">De maattabel volgt binnenkort. Twijfel je over je maat? <a href="contact">Vraag het ons</a>.</p>';
+      '<p class="note" style="margin-top:10px">Geldt voor de effen longsleeves in zwart, navy, groen en wit. Twijfel je? Leg een longsleeve die goed zit plat neer en vergelijk.</p>' +
+      '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:22px 0 8px">Hoodies en gestreepte longsleeve</h3><p class="note">De maattabel volgt binnenkort. Twijfel je over je maat? <a href="contact">Vraag het ons</a>.</p>';
   }
   window.AIKELO_SIZE_TABLES = sizeTables;
   P.info = function () { A().$('#sizeTables').innerHTML = sizeTables(); };

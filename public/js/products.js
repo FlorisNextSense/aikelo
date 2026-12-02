@@ -44,7 +44,7 @@ window.AIKELO_CATEGORIES = {
   window.AIKELO_PRODUCTS = [
     {
       id: 'longsleeve-logo', code: 'E', cat: 'longsleeves',
-      name: 'Longsleeve Logo', price: 69.99, img: 'ls-logo',
+      name: 'Longsleeve', price: 69.99, img: 'ls-logo',
       colors: ['zwart'], sizes: LS_SIZES,
       short: 'Zwart, aikelo over de borst, klein motto op de rug.',
       desc: 'Zwart met aikelo groot over de borst. Op de rug, laag bij de zoom, een klein “made to live in”.',
@@ -52,7 +52,7 @@ window.AIKELO_CATEGORIES = {
     },
     {
       id: 'longsleeve-motto', code: 'A', cat: 'longsleeves',
-      name: 'Longsleeve Made to live in', price: 69.99, img: 'ls-motto',
+      name: 'Longsleeve', price: 69.99, img: 'ls-motto',
       colors: ['navy'], sizes: LS_SIZES,
       short: '“made to live in” groot op de rug, klein aikelo bij de zoom.',
       desc: 'Navy, met op de rug “made to live in” in witte letters. Van voren alleen een klein aikelo bij de zoom.',
@@ -60,7 +60,7 @@ window.AIKELO_CATEGORIES = {
     },
     {
       id: 'longsleeve-01', code: '01', cat: 'longsleeves',
-      name: 'Longsleeve 01', price: 69.99, img: 'ls-01',
+      name: 'Longsleeve', price: 69.99, img: 'ls-01',
       colors: ['groen'], sizes: LS_SIZES,
       short: 'Een groot 01 op de rug, “made to live in” op de borst.',
       desc: 'Groen, met op de rug een groot 01 en daaronder een klein aikelo. Van voren “made to live in” op de borst.',
@@ -68,7 +68,7 @@ window.AIKELO_CATEGORIES = {
     },
     {
       id: 'longsleeve-livein', code: 'L', cat: 'longsleeves',
-      name: 'Longsleeve Live in', price: 69.99, img: 'ls-livein',
+      name: 'Longsleeve', price: 69.99, img: 'ls-livein',
       colors: ['wit'], sizes: LS_SIZES,
       short: 'Wit, met een groot bordeaux “live in” op de rug.',
       desc: 'Wit, met op de rug een klein “made to” en daaronder groot “live in” in bordeaux. Van voren een klein bordeaux aikelo op de borst.',
@@ -76,7 +76,7 @@ window.AIKELO_CATEGORIES = {
     },
     {
       id: 'longsleeve-streep', code: 'S', cat: 'longsleeves',
-      name: 'Longsleeve Streep', price: 74.99, img: 'streep',
+      name: 'Gestreepte longsleeve', price: 74.99, img: 'streep',
       colors: ['navy', 'groen', 'zwart'], sizes: STREEP_SIZES,
       short: 'Wit met gekleurde strepen, print direct over de strepen.',
       desc: 'Een klassieke streep in wit met navy, groen of zwart, met een effen boord in dezelfde kleur. De aikelo-print staat direct over de strepen heen: rood op navy en zwart, geel op groen.',
@@ -84,7 +84,7 @@ window.AIKELO_CATEGORIES = {
     },
     {
       id: 'hoodie-verticaal', code: '11', cat: 'hoodies',
-      name: 'Hoodie Verticaal', price: 84.99, img: 'hoodie-11',
+      name: 'Hoodie', price: 84.99, img: 'hoodie-11',
       colors: ['navy', 'zwart'], sizes: HOODIE_SIZES,
       short: 'aikelo in grote letters van boven naar beneden over de rug.',
       desc: 'Op de rug aikelo in grote witte letters, van de capuchon tot de zoom. Van voren alleen een klein aikelo bij de zoom.',
@@ -92,7 +92,7 @@ window.AIKELO_CATEGORIES = {
     },
     {
       id: 'hoodie-boog', code: '5', cat: 'hoodies',
-      name: 'Hoodie Boog', price: 84.99, img: 'hoodie-5',
+      name: 'Hoodie', price: 84.99, img: 'hoodie-5',
       colors: ['bordeaux'], sizes: HOODIE_SIZES,
       short: '“MADE TO LIVE IN” in een boog over de rug.',
       desc: 'Bordeaux, met op de rug “MADE TO LIVE IN” in een grote boog en 2026 eronder. Van voren een klein aikelo op de borst.',
@@ -100,7 +100,7 @@ window.AIKELO_CATEGORIES = {
     },
     {
       id: 'hoodie-01', code: '6', cat: 'hoodies',
-      name: 'Hoodie 01.', price: 84.99, img: 'hoodie-6',
+      name: 'Hoodie', price: 84.99, img: 'hoodie-6',
       colors: ['grijs'], sizes: HOODIE_SIZES,
       short: 'Grijs, met een groot “01.” en aikelo op de rug.',
       desc: 'Grijs, met op de rug een groot “01.” en daaronder aikelo. Van voren een klein aikelo op de borst, en bij de zoom “made to live in” en 2026.',
@@ -108,7 +108,7 @@ window.AIKELO_CATEGORIES = {
     },
     {
       id: 'hoodie-motto', code: '14', cat: 'hoodies',
-      name: 'Hoodie Made to live in', price: 84.99, img: 'hoodie-14',
+      name: 'Hoodie', price: 84.99, img: 'hoodie-14',
       colors: ['groen'], sizes: HOODIE_SIZES,
       short: '“made to live in” onder elkaar op de rug.',
       desc: 'Groen, met op de rug “made to live in” onder elkaar in witte letters. Van voren een klein aikelo op de borst.',
