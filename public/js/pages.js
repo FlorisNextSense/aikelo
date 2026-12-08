@@ -139,7 +139,7 @@
       '</div></fieldset>' : '<p class="opt-color"><span class="dot" style="background:' + COLORS[color].hex + '"></span>Kleur: <b id="colorName"></b></p>') +
       '<fieldset class="opt"><legend>Maat <button type="button" class="size-guide-btn" id="sizeGuideBtn">Maattabel</button></legend><div class="sizes">' +
       p.sizes.map(function (s) { return '<label class="size"><input type="radio" name="size" value="' + s + '"><span>' + s + '</span></label>'; }).join('') +
-      '</div></fieldset>' +
+      '</div>' + (p.cat === 'longsleeves' && !p.soon ? '<p class="note" style="margin-top:10px">Model is 1,90 m, 80 kg en draagt maat L.</p>' : '') + '</fieldset>' +
       '<p class="form-msg" id="buyMsg" role="alert"></p>' +
       '<div class="buy-row"><div class="qty"><button type="button" id="qMinus" aria-label="Eén minder">−</button><output id="qVal" aria-label="Aantal">1</output><button type="button" id="qPlus" aria-label="Eén meer">+</button></div>' +
       (p.soon ? '<button class="btn" type="button" disabled>Coming soon</button>' : '<button class="btn" type="submit">In winkelmandje</button>') + window.AIKELO_WISH_BTN(p, 'inline') + '</div>' +
@@ -152,7 +152,7 @@
       '<div class="accs">' +
       '<details class="acc" open><summary>Beschrijving</summary><div class="acc-body">' + a.esc(p.desc) + '</div></details>' +
       '<details class="acc"><summary>Pasvorm &amp; materiaal</summary><div class="acc-body">' + (p.cat === 'longsleeves'
-        ? 'Normale pasvorm, valt recht. Zwaar katoen dat zachter wordt naarmate je hem vaker draagt. Twijfel je tussen twee maten? Neem je normale maat.'
+        ? 'Normale pasvorm, valt recht. Zwaar katoen dat zachter wordt naarmate je hem vaker draagt. Model is 1,90 m, 80 kg en draagt maat L. Twijfel je tussen twee maten? Neem je normale maat.'
         : 'Ruime, wat oversized pasvorm met verlaagde schouders. Zacht en warm aan de binnenkant. Wil je hem minder ruim? Neem een maat kleiner.') + ' Bekijk de <a href="info#maten">maattabel</a>.</div></details>' +
       '<details class="acc"><summary>Wassen</summary><div class="acc-body">Binnenstebuiten wassen op 30 graden, niet in de droger, niet strijken op de print. Zo blijft de print het langst mooi.</div></details>' +
       '<details class="acc"><summary>Verzenden &amp; retour</summary><div class="acc-body">We versturen binnen ' + a.esc(CFG.deliveryText) + ' met track &amp; trace. Verzending kost ' + a.money2(CFG.shippingCost) + ', en is gratis vanaf ' + a.money(CFG.freeShippingFrom) + '. Past het niet? Je hebt 14 dagen om te ruilen of te retourneren. <a href="info#retour">Meer info</a>.</div></details>' +
@@ -218,7 +218,7 @@
       '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:18px 0 8px">Longsleeves</h3><div class="table-scroll"><table class="sizes-t"><thead><tr><th>Maat</th><th>Borst (½)</th><th>Lengte</th><th>Mouw</th></tr></thead><tbody>' +
       window.AIKELO_SIZE_CHART.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + n(r[1]) + ' cm</td><td>' + n(r[2]) + ' cm</td><td>' + n(r[3]) + ' cm</td></tr>'; }).join('') +
       '</tbody></table></div>' +
-      '<p class="note" style="margin-top:10px">Geldt voor de effen longsleeves in zwart, navy, groen en wit. Twijfel je? Leg een longsleeve die goed zit plat neer en vergelijk.</p>' +
+      '<p class="note" style="margin-top:10px">Geldt voor de effen longsleeves in zwart, navy, groen en wit. Ter vergelijking: ons model is 1,90 m, 80 kg en draagt maat L. Twijfel je? Leg een longsleeve die goed zit plat neer en vergelijk.</p>' +
       '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:22px 0 8px">Hoodies en gestreepte longsleeve</h3><p class="note">De maattabel volgt binnenkort. Twijfel je over je maat? <a href="contact">Vraag het ons</a>.</p>';
   }
   window.AIKELO_SIZE_TABLES = sizeTables;
