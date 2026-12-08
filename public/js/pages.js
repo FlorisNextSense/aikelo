@@ -150,11 +150,11 @@
       '<li>' + I.pen + 'Ontworpen uit eigen schetsen</li>' +
       '</ul>' +
       '<div class="accs">' +
-      '<details class="acc" open><summary>Beschrijving</summary><div class="acc-body">' + a.esc(p.desc) + '</div></details>' +
-      '<details class="acc"><summary>Pasvorm &amp; materiaal</summary><div class="acc-body">' + (p.cat === 'longsleeves'
-        ? 'Normale pasvorm, valt recht. Zwaar katoen dat zachter wordt naarmate je hem vaker draagt. Model is 1,90 m, 80 kg en draagt maat L. Twijfel je tussen twee maten? Neem je normale maat.'
+      '<details class="acc" open><summary>Beschrijving</summary><div class="acc-body"><p>' + a.esc(p.desc) + '</p>' + (p.details ? '<ul class="pdp-details">' + p.details.map(function (d) { return '<li>' + a.esc(d) + '</li>'; }).join('') + '</ul>' : '') + '</div></details>' +
+      '<details class="acc"><summary>Pasvorm &amp; materiaal</summary><div class="acc-body">' + (p.fabric ? '<ul class="pdp-details" style="margin:0 0 12px">' + p.fabric.map(function (d) { return '<li>' + a.esc(d) + '</li>'; }).join('') + '</ul>' : '') + (p.cat === 'longsleeves'
+        ? 'Normale pasvorm, valt recht. Model is 1,90 m, 80 kg en draagt maat L. Twijfel je tussen twee maten? Neem je normale maat.'
         : 'Ruime, wat oversized pasvorm met verlaagde schouders. Zacht en warm aan de binnenkant. Wil je hem minder ruim? Neem een maat kleiner.') + ' Bekijk de <a href="info#maten">maattabel</a>.</div></details>' +
-      '<details class="acc"><summary>Wassen</summary><div class="acc-body">Binnenstebuiten wassen op 30 graden, niet in de droger, niet strijken op de print. Zo blijft de print het langst mooi.</div></details>' +
+      '<details class="acc"><summary>Wassen</summary><div class="acc-body">Binnenstebuiten wassen op maximaal 30 graden, samen met dezelfde kleuren. Geen bleekmiddel en niet in de droger. Strijken op een lage stand, binnenstebuiten en nooit op de print. Zo blijft hij het langst mooi.</div></details>' +
       '<details class="acc"><summary>Verzenden &amp; retour</summary><div class="acc-body">We versturen binnen ' + a.esc(CFG.deliveryText) + ' met track &amp; trace. Verzending kost ' + a.money2(CFG.shippingCost) + ', en is gratis vanaf ' + a.money(CFG.freeShippingFrom) + '. Past het niet? Je hebt 14 dagen om te ruilen of te retourneren. <a href="info#retour">Meer info</a>.</div></details>' +
       '</div>' +
       '</div></div>' +
