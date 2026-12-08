@@ -25,10 +25,11 @@ window.AIKELO_COLORS = {
   zwart:            { name: 'Zwart',            hex: '#161616' }
 };
 
-// Maattabel van de effen longsleeves, plat gemeten in cm (kan tot 2,5 cm afwijken)
+// Maattabel van de effen longsleeves, plat gemeten in cm
 window.AIKELO_SIZE_CHART = [
-  // maat, breedte (oksel tot oksel), lengte
-  ['S', 52, 70.5], ['M', 56, 73.5], ['L', 60, 76.5], ['XL', 64, 79.5], ['2XL', 68, 82.5], ['3XL', 72, 85.5]
+  // maat, halve borstbreedte (oksel tot oksel), lengte, mouwlengte
+  ['XXS', 50, 65, 60.5], ['XS', 52, 68, 61.5], ['S', 54, 72, 63], ['M', 58, 76, 64.5],
+  ['L', 61, 78, 65], ['XL', 64, 80, 65.5], ['XXL', 68, 82, 66], ['3XL', 72, 84, 66.5]
 ];
 
 window.AIKELO_CATEGORIES = {
@@ -37,7 +38,7 @@ window.AIKELO_CATEGORIES = {
 };
 
 (function () {
-  var LS_SIZES = ['S', 'M', 'L', 'XL', '2XL', '3XL']; // maattabel: AIKELO_SIZE_CHART hieronder
+  var LS_SIZES = ['XXS', 'XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL']; // maattabel: AIKELO_SIZE_CHART hieronder
   var STREEP_SIZES = ['S', 'M', 'L', 'XL'];
   var HOODIE_SIZES = ['S', 'M', 'L', 'XL'];
 

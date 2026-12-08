@@ -214,9 +214,9 @@
   }
   function sizeTables() {
     var n = function (x) { return String(x).replace('.', ','); };
-    return '<p class="note">Gemeten plat op tafel. Breedte is van oksel tot oksel. Maten kunnen tot 2,5 cm afwijken.</p>' +
-      '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:18px 0 8px">Longsleeves</h3><div class="table-scroll"><table class="sizes-t"><thead><tr><th>Maat</th><th>Breedte</th><th>Lengte</th></tr></thead><tbody>' +
-      window.AIKELO_SIZE_CHART.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + n(r[1]) + ' cm</td><td>' + n(r[2]) + ' cm</td></tr>'; }).join('') +
+    return '<p class="note">Gemeten plat op tafel. Borst is de halve borstbreedte, van oksel tot oksel. Lengte meet je van het hoogste punt van de schouder tot de zoom, de mouw van de schoudernaad tot het einde van de mouw.</p>' +
+      '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:18px 0 8px">Longsleeves</h3><div class="table-scroll"><table class="sizes-t"><thead><tr><th>Maat</th><th>Borst (½)</th><th>Lengte</th><th>Mouw</th></tr></thead><tbody>' +
+      window.AIKELO_SIZE_CHART.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + n(r[1]) + ' cm</td><td>' + n(r[2]) + ' cm</td><td>' + n(r[3]) + ' cm</td></tr>'; }).join('') +
       '</tbody></table></div>' +
       '<p class="note" style="margin-top:10px">Geldt voor de effen longsleeves in zwart, navy, groen en wit. Twijfel je? Leg een longsleeve die goed zit plat neer en vergelijk.</p>' +
       '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:22px 0 8px">Hoodies en gestreepte longsleeve</h3><p class="note">De maattabel volgt binnenkort. Twijfel je over je maat? <a href="contact">Vraag het ons</a>.</p>';
