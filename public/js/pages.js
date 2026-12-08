@@ -130,7 +130,7 @@
       '</div>' +
       '<div class="buybox">' +
       '<p class="eyebrow">' + a.esc(CATS[p.cat].name) + ' · No. ' + a.esc(p.code) + '</p>' +
-      '<h1>' + a.esc(p.name) + '</h1>' +
+      '<h1>' + a.esc(p.name) + ' – ' + a.esc(COLORS[color].name) + '</h1>' +
       (p.soon ? '<div class="price">Coming soon <small>binnenkort te koop</small></div>' : '<div class="price">' + a.money(p.price) + ' <small>incl. btw</small></div>') +
       '<p>' + a.esc(p.short) + '</p>' +
       '<form id="buyForm" novalidate>' +
@@ -150,8 +150,12 @@
       '<li>' + I.pen + 'Ontworpen uit eigen schetsen</li>' +
       '</ul>' +
       '<div class="accs">' +
-      '<details class="acc" open><summary>Beschrijving</summary><div class="acc-body"><p>' + a.esc(p.desc) + '</p>' + (p.details ? '<ul class="pdp-details">' + p.details.map(function (d) { return '<li>' + a.esc(d) + '</li>'; }).join('') + '</ul>' : '') + '</div></details>' +
-      '<details class="acc"><summary>Pasvorm &amp; materiaal</summary><div class="acc-body">' + (p.fabric ? '<ul class="pdp-details" style="margin:0 0 12px">' + p.fabric.map(function (d) { return '<li>' + a.esc(d) + '</li>'; }).join('') + '</ul>' : '') + (p.cat === 'longsleeves'
+      '<details class="acc" open><summary>Beschrijving</summary><div class="acc-body">' + (p.details
+        ? '<ul class="pdp-details" style="margin-top:0">' + p.details.map(function (d) { return '<li>' + a.esc(d) + '</li>'; }).join('') + '</ul>' +
+          (p.fabric ? '<p style="margin-top:14px"><b>Stof:</b> ' + a.esc(p.fabric) + '</p>' : '') +
+          '<p style="margin-top:14px">Was hem binnenstebuiten, zo blijft de print het langst mooi.</p>'
+        : a.esc(p.desc)) + '</div></details>' +
+      '<details class="acc"><summary>Pasvorm &amp; materiaal</summary><div class="acc-body">' + (p.cat === 'longsleeves'
         ? 'Normale pasvorm, valt recht. Model is 1,90 m, 80 kg en draagt maat L. Twijfel je tussen twee maten? Neem je normale maat.'
         : 'Ruime, wat oversized pasvorm met verlaagde schouders. Zacht en warm aan de binnenkant. Wil je hem minder ruim? Neem een maat kleiner.') + ' Bekijk de <a href="info#maten">maattabel</a>.</div></details>' +
       '<details class="acc"><summary>Wassen</summary><div class="acc-body">Binnenstebuiten wassen op maximaal 30 graden, samen met dezelfde kleuren. Geen bleekmiddel en niet in de droger. Strijken op een lage stand, binnenstebuiten en nooit op de print. Zo blijft hij het langst mooi.</div></details>' +
