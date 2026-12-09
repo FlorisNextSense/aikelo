@@ -403,7 +403,7 @@ table.sizes-t th { font-weight: 500; font-size: 12px; letter-spacing: .15em; tex
 @media (max-width: 860px) {
   .hero2 { height: 88vh; height: 88svh; }
   .hero-panels { grid-template-columns: 1fr 1fr; }
-  /* op mobiel passen er twee: de groene en de gestreepte longsleeve */
+  /* op mobiel passen er twee: de laatste twee longsleeves */
   .hero-panel:nth-child(-n+2) { display: none; }
   .hero-panel img.ls { width: 116%; }
   .hero-panel img { width: 112%; max-width: none; top: 38%; }

@@ -33,14 +33,13 @@
 
   // ---------- lookbook ----------
   // Achtergrondtint per kleur, zodat elk ontwerp een eigen sfeer krijgt
-  var LB_BG = { zwart: ['#D9D4C9', '#E8E4DB'], navy: ['#D3CEC3', '#E4E0D7'], bordeaux: ['#E7E2D8', '#D6D0C4'], groen: ['#D9D5CA', '#ECE8DF'], grijs: ['#2A2A2D', '#3A3A3E'], wit: ['#BDB6A8', '#CFC9BC'] };
+  var LB_BG = { blauw: ['#D6D3CB', '#E6E2DA'], zwart: ['#D9D4C9', '#E8E4DB'], navy: ['#D3CEC3', '#E4E0D7'], bordeaux: ['#E7E2D8', '#D6D0C4'], groen: ['#D9D5CA', '#ECE8DF'], grijs: ['#2A2A2D', '#3A3A3E'], wit: ['#BDB6A8', '#CFC9BC'] };
   // Een korte tekst per ontwerp
   var LB_TEXT = {
     'longsleeve-logo': 'Zwart, met aikelo over de borst. Achterop alleen een fluistering: made to live in.',
     'longsleeve-motto': 'made to live in. Groot op je rug, zoals je het zou zeggen.',
     'longsleeve-01': 'Een groot 01 op de rug. De eerste, en dat mag iedereen zien.',
     'longsleeve-livein': 'made to, klein. live in, groot en bordeaux. Daar draait het om.',
-    'longsleeve-streep': 'Strepen met een effen boord, en een vette aikelo er dwars overheen. Klassiek, maar net anders.',
     'hoodie-verticaal': 'aikelo van boven naar beneden over je hele rug. Niet te missen.',
     'hoodie-boog': 'MADE TO LIVE IN in een boog over de rug, als een clubnaam.',
     'hoodie-01': 'Grijs, rustig, met een groot 01. op de rug.',
@@ -80,7 +79,7 @@
       '<div class="lb-steps">' +
       '<figure class="lb-step reveal"><div class="lb-step-img grey"><img src="img/lookbook/template-longsleeve.jpg" alt="Leeg template van een longsleeve, voor- en achterkant" loading="lazy"></div><figcaption><span>Stap 1</span><b>Het lege template</b>Een longsleeve zonder iets erop. Nog alles kan.</figcaption></figure>' +
       '<figure class="lb-step reveal"><div class="lb-step-img idea"><p>aikelo<br>01<br>live in<br><em>made to live in</em></p></div><figcaption><span>Stap 2</span><b>Het idee</b>Wat Floris onderweg, thuis en op straat ziet, wordt een schets.</figcaption></figure>' +
-      '<figure class="lb-step reveal"><div class="lb-step-img" style="background:#D9D5CA"><img src="' + a.img(a.product('longsleeve-01-groen'), 'groen', 'achter') + '" alt="Groene longsleeve met 01, achterkant" loading="lazy"></div><figcaption><span>Stap 3</span><b>Een aikelo</b>Een groot 01 op de rug, aikelo eronder. Klaar om in te leven.</figcaption></figure>' +
+      '<figure class="lb-step reveal"><div class="lb-step-img" style="background:#D9D5CA"><img src="' + a.img(a.product('longsleeve-01-blauw'), 'blauw', 'achter') + '" alt="Blauwe longsleeve met 01, achterkant" loading="lazy"></div><figcaption><span>Stap 3</span><b>Een aikelo</b>Een groot 01 op de rug, aikelo eronder. Klaar om in te leven.</figcaption></figure>' +
       '</div></section>' +
 
       chapter('01', 'Longsleeves', 'Op de rug mag het groot. Van voren een klein aikelo op de borst of bij de zoom.') +
@@ -222,8 +221,8 @@
       '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:18px 0 8px">Longsleeves</h3><div class="table-scroll"><table class="sizes-t"><thead><tr><th>Maat</th><th>Borst (½)</th><th>Lengte</th><th>Mouw</th></tr></thead><tbody>' +
       window.AIKELO_SIZE_CHART.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + n(r[1]) + ' cm</td><td>' + n(r[2]) + ' cm</td><td>' + n(r[3]) + ' cm</td></tr>'; }).join('') +
       '</tbody></table></div>' +
-      '<p class="note" style="margin-top:10px">Geldt voor de effen longsleeves in zwart, navy, groen en wit. Ter vergelijking: ons model is 1,90 m, 80 kg en draagt maat L. Twijfel je? Leg een longsleeve die goed zit plat neer en vergelijk.</p>' +
-      '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:22px 0 8px">Hoodies en gestreepte longsleeve</h3><p class="note">De maattabel volgt binnenkort. Twijfel je over je maat? <a href="contact">Vraag het ons</a>.</p>';
+      '<p class="note" style="margin-top:10px">Geldt voor de longsleeves in zwart, navy, Mindful Blue en wit. Ter vergelijking: ons model is 1,90 m, 80 kg en draagt maat L. Twijfel je? Leg een longsleeve die goed zit plat neer en vergelijk.</p>' +
+      '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:22px 0 8px">Hoodies</h3><p class="note">De maattabel volgt binnenkort. Twijfel je over je maat? <a href="contact">Vraag het ons</a>.</p>';
   }
   window.AIKELO_SIZE_TABLES = sizeTables;
   P.info = function () { A().$('#sizeTables').innerHTML = sizeTables(); };

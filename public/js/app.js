@@ -237,7 +237,7 @@
         var c = p.colors[0];
         return '<a class="search-item" href="' + url(p, c) + '"><span class="search-thumb"><img src="' + img(p, c, 'achter') + '" alt="" loading="lazy"></span>' +
           '<span><b>' + esc(p.name) + '</b><small>' + esc(CATS[p.cat].name) + ' · ' + esc(COLORS[c].name) + ' · ' + (p.soon ? 'Coming soon' : money(p.price)) + '</small></span></a>';
-      }).join('') + '</div>' : '<p class="note">Niets gevonden. Probeer “streep” of een kleur zoals “groen”.</p>');
+      }).join('') + '</div>' : '<p class="note">Niets gevonden. Probeer “hoodie” of een kleur zoals “navy”.</p>');
   }
   function openSearch() {
     lastFocus = document.activeElement;
