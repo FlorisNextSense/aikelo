@@ -52,14 +52,21 @@ Direct online betalen (iDEAL via Mollie of Stripe) vraagt een klein stukje serve
 
 ## Online zetten
 
-De site staat op **GitHub Pages**: https://florisnextsense.github.io/aikelo/
+De site staat op **GitHub Pages**, op eigen domein https://aikelo.nl (ook bereikbaar via https://florisnextsense.github.io/aikelo/).
 Elke push naar `main` wordt automatisch gedeployed via [.github/workflows/pages.yml](.github/workflows/pages.yml) (alleen de map `public/` gaat online).
 
 **Cache:** in de HTML staan de CSS/JS-links als `style.css?v=dev`. Bij elke deploy vervangt de workflow `dev` door het commitnummer,
 zodat bezoekers na een wijziging meteen de nieuwe opmaak krijgen in plaats van een oude versie uit hun browser.
 
 Alle links zijn relatief, dus de site werkt ook op een eigen domein of op een andere host.
-Alleen `public/404.html` heeft `<base href="/aikelo/">`; pas dat aan naar `/` als je een eigen domein koppelt
-(Settings → Pages → Custom domain).
+`404.html` en `coming-soon.html` kiezen zelf de juiste `<base>`: `/aikelo/` op github.io, `/` op aikelo.nl.
+
+**Domein aikelo.nl:** ingesteld bij Settings → Pages → Custom domain. DNS bij de registrar:
+
+| Type | Naam | Waarde |
+|---|---|---|
+| A | @ | 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153 (vier records) |
+| AAAA | @ | 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153 |
+| CNAME | www | florisnextsense.github.io |
 
 `firebase.json` staat er nog voor als je later toch naar Firebase Hosting wilt.

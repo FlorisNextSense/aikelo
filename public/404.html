@@ -2,7 +2,8 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<base href="/aikelo/">
+<!-- plaatjes en links vanaf de site-root laden, ook op een dieper pad (aikelo.nl of github.io/aikelo) -->
+<script>document.write('<base href="' + (location.hostname.endsWith('github.io') ? '/aikelo/' : '/') + '">')</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Niet gevonden · AIKELO</title>
 <meta name="description" content="Deze pagina bestaat niet.">
