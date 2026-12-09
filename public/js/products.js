@@ -34,15 +34,13 @@ window.AIKELO_SIZE_CHART = [
 ];
 
 window.AIKELO_CATEGORIES = {
-  longsleeves: { name: 'Longsleeves', blurb: 'Longsleeves met print voor en achter.' },
-  hoodies:     { name: 'Hoodies',     blurb: 'Zware hoodies, groot op de rug.' }
+  longsleeves: { name: 'Longsleeves', blurb: 'Longsleeves met print voor en achter.' }
 };
 
 (function () {
   var LS_SIZES = ['XXS', 'XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL']; // maattabel: AIKELO_SIZE_CHART hieronder
   // stof en afwerking van de effen longsleeves
   var LS_FABRIC = '100% biologisch katoen, single jersey, voorgewassen';
-  var HOODIE_SIZES = ['S', 'M', 'L', 'XL'];
 
   window.AIKELO_PRODUCTS = [
     {
@@ -79,38 +77,6 @@ window.AIKELO_CATEGORIES = {
       short: 'Witte longsleeve met “live in” in bordeaux op de rug.',
       desc: 'made to, klein. live in, groot. Want daar draait het om: kleding waar je echt in leeft. Op de rug in diep bordeaux, op een frisse witte longsleeve. Van voren alleen een klein bordeaux aikelo op de borst. In de zomer los, in de winter onder je jas.',
       details: ['Normale pasvorm, valt recht', 'Grote print “made to live in” in bordeaux op de rug', 'Kleine bordeaux print aikelo op de borst', 'Halsboord in 1x1-rib'],
-      isNew: true
-    },
-    {
-      id: 'hoodie-verticaal', code: '11', cat: 'hoodies',
-      name: 'Hoodie', price: 84.99, img: 'hoodie-11',
-      colors: ['navy', 'zwart'], sizes: HOODIE_SIZES, soon: true,
-      short: 'aikelo in grote letters van boven naar beneden over de rug.',
-      desc: 'Op de rug aikelo in grote witte letters, van de capuchon tot de zoom. Van voren alleen een klein aikelo bij de zoom.',
-      isNew: true
-    },
-    {
-      id: 'hoodie-boog', code: '5', cat: 'hoodies',
-      name: 'Hoodie', price: 84.99, img: 'hoodie-5',
-      colors: ['bordeaux'], sizes: HOODIE_SIZES, soon: true,
-      short: '“MADE TO LIVE IN” in een boog over de rug.',
-      desc: 'Bordeaux, met op de rug “MADE TO LIVE IN” in een grote boog en 2026 eronder. Van voren een klein aikelo op de borst.',
-      isNew: true
-    },
-    {
-      id: 'hoodie-01', code: '6', cat: 'hoodies',
-      name: 'Hoodie', price: 84.99, img: 'hoodie-6',
-      colors: ['grijs'], sizes: HOODIE_SIZES, soon: true,
-      short: 'Grijs, met een groot “01.” en aikelo op de rug.',
-      desc: 'Grijs, met op de rug een groot “01.” en daaronder aikelo. Van voren een klein aikelo op de borst, en bij de zoom “made to live in” en 2026.',
-      isNew: true
-    },
-    {
-      id: 'hoodie-motto', code: '14', cat: 'hoodies',
-      name: 'Hoodie', price: 84.99, img: 'hoodie-14',
-      colors: ['groen'], sizes: HOODIE_SIZES, soon: true,
-      short: '“made to live in” onder elkaar op de rug.',
-      desc: 'Groen, met op de rug “made to live in” onder elkaar in witte letters. Van voren een klein aikelo op de borst.',
       isNew: true
     }
   ];

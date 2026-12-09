@@ -69,8 +69,8 @@
 </main>
 <script>
   // buitenste ring: groot en wazig, binnenste ring: kleiner en nog waziger
-  var outer = ['ls-motto-navy', 'hoodie-11-zwart', 'ls-01-blauw', 'ls-livein-wit', 'hoodie-5-bordeaux', 'ls-logo-zwart', 'hoodie-14-groen', 'hoodie-6-grijs'];
-  var inner = ['hoodie-11-navy', 'ls-01-blauw', 'hoodie-5-bordeaux', 'ls-livein-wit', 'ls-logo-zwart'];
+  var outer = ['ls-motto-navy', 'ls-01-blauw', 'ls-livein-wit', 'ls-logo-zwart', 'ls-motto-navy', 'ls-01-blauw', 'ls-livein-wit', 'ls-logo-zwart'];
+  var inner = ['ls-livein-wit', 'ls-logo-zwart', 'ls-01-blauw', 'ls-motto-navy', 'ls-livein-wit'];
   function ring(id, list, r, rm, w, wm, blur, offset) {
     document.getElementById(id).innerHTML = list.map(function (n, i) {
       var a = offset + i * 360 / list.length;

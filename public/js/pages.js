@@ -40,10 +40,6 @@
     'longsleeve-motto': 'made to live in. Groot op je rug, zoals je het zou zeggen.',
     'longsleeve-01': 'Een groot 01 op de rug. De eerste, en dat mag iedereen zien.',
     'longsleeve-livein': 'made to, klein. live in, groot en bordeaux. Daar draait het om.',
-    'hoodie-verticaal': 'aikelo van boven naar beneden over je hele rug. Niet te missen.',
-    'hoodie-boog': 'MADE TO LIVE IN in een boog over de rug, als een clubnaam.',
-    'hoodie-01': 'Grijs, rustig, met een groot 01. op de rug.',
-    'hoodie-motto': 'made to live in, onder elkaar, op een warme groene hoodie.'
   };
 
   P.lookbook = function () {
@@ -60,7 +56,7 @@
         '</article>';
     }
     function chapter(no, title, text) {
-      var id = no === '01' ? ' id="longsleeves"' : no === '02' ? ' id="hoodies"' : '';
+      var id = no === '01' ? ' id="longsleeves"' : '';
       return '<header class="lb-chapter reveal"' + id + '><span class="lb-chapter-no">' + no + '</span><div><h2>' + title + '</h2><p class="lead">' + text + '</p></div></header>';
     }
     function detail(id, color, label, text) {
@@ -70,7 +66,6 @@
     }
     // wat nog Coming soon is, staat niet in het lookbook
     var longs = PRODUCTS.filter(function (p) { return p.cat === 'longsleeves' && !p.soon; });
-    var hoodies = PRODUCTS.filter(function (p) { return p.cat === 'hoodies' && !p.soon; });
 
     a.$('#lookbook').innerHTML =
       // proces: van leeg template naar aikelo
@@ -84,7 +79,6 @@
 
       chapter('01', 'Longsleeves', 'Op de rug mag het groot. Van voren een klein aikelo op de borst of bij de zoom.') +
       (longs.length ? longs.map(look).join('') : '<div class="lb-soon reveal"><p class="eyebrow">Collectie No. 1</p><p class="lb-quote-big">Coming soon</p><p class="lead">De looks komen hier zodra de eerste stukken klaar zijn.</p></div>') +
-      (hoodies.length ? chapter('02', 'Hoodies', 'Zwaar, ruim en warm. Groot op de rug, klein aikelo van voren.') + hoodies.map(look).join('') : '') +
 
       // slot
       '<section class="lb-outro reveal"><img src="img/logo.svg" alt="" aria-hidden="true"><p class="lead">made to live in. Niet voor de kast, maar voor elke dag.</p>' +
@@ -221,8 +215,7 @@
       '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:18px 0 8px">Longsleeves</h3><div class="table-scroll"><table class="sizes-t"><thead><tr><th>Maat</th><th>Borst (½)</th><th>Lengte</th><th>Mouw</th></tr></thead><tbody>' +
       window.AIKELO_SIZE_CHART.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + n(r[1]) + ' cm</td><td>' + n(r[2]) + ' cm</td><td>' + n(r[3]) + ' cm</td></tr>'; }).join('') +
       '</tbody></table></div>' +
-      '<p class="note" style="margin-top:10px">Geldt voor de longsleeves in zwart, navy, Mindful Blue en wit. Ter vergelijking: ons model is 1,90 m, 80 kg en draagt maat L. Twijfel je? Leg een longsleeve die goed zit plat neer en vergelijk.</p>' +
-      '<h3 style="font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:22px 0 8px">Hoodies</h3><p class="note">De maattabel volgt binnenkort. Twijfel je over je maat? <a href="contact">Vraag het ons</a>.</p>';
+      '<p class="note" style="margin-top:10px">Geldt voor de longsleeves in zwart, navy, Mindful Blue en wit. Ter vergelijking: ons model is 1,90 m, 80 kg en draagt maat L. Twijfel je? Leg een longsleeve die goed zit plat neer en vergelijk.</p>';
   }
   window.AIKELO_SIZE_TABLES = sizeTables;
   P.info = function () { A().$('#sizeTables').innerHTML = sizeTables(); };
